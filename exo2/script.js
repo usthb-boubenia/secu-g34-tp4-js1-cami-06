@@ -2,7 +2,7 @@
 // initialisation d un tableau slide 38
 const etudiants=["Etudiant1","Etudiant2","Etudiant3"];
 // initialisation d un objet etudiant slide 39
-const etudiant={nom:"john",prenom:"doe",age:30};
+const etudiant={nom:"John",prenom:"DOE",age:30};
 // initialisation d un tableau d objets etudiant slide 40
 const tableauobjet=[
 {nom:"nom1",prenom:"prenom1",age:21},
